@@ -1,0 +1,1 @@
+export { storefront as storeInfo } from "./template-config";
